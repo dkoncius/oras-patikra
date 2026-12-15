@@ -36,10 +36,10 @@ fi
 GAUTA=$(./oras.sh 15)
 if [[ "$GAUTA" == "Vėsu" ]]; then
  echo "✅ 15: $GAUTA"
- ((PAVYKO++))
+  PAVYKO=$((PAVYKO + 1))
 else
- echo "❌ 20: laukta Vėsu, gauta $GAUTA"
- ((KLAIDA++))
+ echo "❌ 15: laukta Vėsu, gauta $GAUTA"
+  KLAIDA=$((KLAIDA + 1))
 fi
 
 echo "Pavyko: $PAVYKO iš $((PAVYKO + KLAIDA))"
