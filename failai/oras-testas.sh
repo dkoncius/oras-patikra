@@ -14,7 +14,11 @@ else
 fi
 
 # 0 °C – riba
+<<<<<<< HEAD
 GAUTA=$(./oras.sh 15)
+=======
+GAUTA=$(./oras.sh 1)
+>>>>>>> upstream/main
 if [[ "$GAUTA" == "Vėsu" ]]; then
   echo "✅ 15: $GAUTA"
   PAVYKO=$((PAVYKO + 1))
@@ -33,6 +37,17 @@ else
   KLAIDA=$((KLAIDA + 1))
 fi
 
+<<<<<<< HEAD
+=======
+GAUTA=$(./oras.sh 15)
+if [[ "$GAUTA" == "Vėsu" ]]; then
+ echo "✅ 15: $GAUTA"
+ ((PAVYKO++))
+else
+ echo "❌ 20: laukta Vėsu, gauta $GAUTA"
+ ((KLAIDA++))
+fi
+>>>>>>> upstream/main
 
 echo "Pavyko: $PAVYKO iš $((PAVYKO + KLAIDA))"
 [[ $KLAIDA -eq 0 ]]
