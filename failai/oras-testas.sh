@@ -13,13 +13,13 @@ else
   KLAIDA=$((KLAIDA + 1))
 fi
 
-# 0 °C – riba
-GAUTA=$(./oras.sh 0)
+# 15 °C – riba
+GAUTA=$(./oras.sh 15)
 if [[ "$GAUTA" == "Vėsu" ]]; then
-  echo "✅ 0: $GAUTA"
+  echo "✅ 15: $GAUTA"
   PAVYKO=$((PAVYKO + 1))
 else
-  echo "❌ 0: laukta Vėsu, gauta $GAUTA"
+  echo "❌ 15: laukta Vėsu, gauta $GAUTA"
   KLAIDA=$((KLAIDA + 1))
 fi
 
